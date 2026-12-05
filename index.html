@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Latihan Layout HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Portal Praktikum Pemrograman Web</h1>
+            <p>Implementasi Flexbox, CSS Grid, dan Multi-Halaman</p>
+        </header>
+
+        <nav>
+            <div class="logo">GOLEARN</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="aktif">Beranda</a></li>
+                <li><a href="data-diri.html">Data Diri</a></li>
+                <li><a href="galeri-jadwal.html">Galeri & Jadwal</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <article>
+                <h2>Selamat Datang di Halaman Utama</h2>
+                <p>
+                    Halaman ini disusun menggunakan struktur semantik HTML5 yang terdiri dari
+                    <strong>header</strong>, <strong>nav</strong>, <strong>section</strong>,
+                    <strong>article</strong>, <strong>aside</strong>, dan <strong>footer</strong>.
+                </p>
+                <p>
+                    Bagian navigasi atas diatur memakai <em>Flexbox</em> agar logo berada di sisi kiri
+                    dan menu berada di sisi kanan, sedangkan area konten utama menggunakan <em>CSS Grid</em>.
+                </p>
+
+                <!-- Menu navigasi menuju halaman lain di luar tag <nav> -->
+                <div class="shortcut-box">
+                    <strong>Akses Cepat Halaman (Di Luar Tag <nav>):</strong>
+                    <ul>
+                        <li><a href="data-diri.html">Buka Halaman Data Diri</a></li>
+                        <li><a href="galeri-jadwal.html">Buka Halaman Galeri & Tabel Jadwal</a></li>
+                    </ul>
+                </div>
+            </article>
+
+            <aside>
+                <h2>Informasi Ringkas</h2>
+                <p>
+                    Gunakan menu navigasi untuk berpindah antar halaman dan melihat profil mahasiswa
+                    serta jadwal kegiatan praktikum.
+                </p>
+                <table>
+                    <tr>
+                        <th>Topik</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Flexbox & Grid</td>
+                        <td>Aktif</td>
+                    </tr>
+                    <tr>
+                        <td>Multi Page</td>
+                        <td>3 Halaman</td>
+                    </tr>
+                </table>
+            </aside>
+        </section>
+
+        <footer>
+            <p>© 2026 Praktikum Web | Seluruh Hak Cipta Dilindungi</p>
+        </footer>
+    </div>
+</body>
+</html>
